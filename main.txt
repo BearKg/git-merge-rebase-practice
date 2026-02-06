@@ -1,1 +1,1 @@
-this is main file. Have a look at the other files.
+this is main file. Have a look at the other files. Some updates to main.txt
